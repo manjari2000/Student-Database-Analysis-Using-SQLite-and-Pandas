@@ -1,0 +1,16 @@
+student_id,name,department,marks,gender,city
+1,Alice,CSE,85,F,Chennai
+2,Bob,IT,90,M,Coimbatore
+3,Charlie,AI,75,M,Salem
+4,Diana,CSE,95,F,Erode
+5,Ethan,AI,60,M,Madurai
+6,Fiona,IT,88,F,Trichy
+7,George,CSE,70,M,Tirunelveli
+8,Hema,AI,92,F,Chennai
+9,Ian,CSE,78,M,Coimbatore
+10,Jenny,IT,83,F,Salem
+11,Kiran,AI,55,M,Erode
+12,Latha,CSE,97,F,Madurai
+13,Manoj,IT,66,M,Trichy
+14,Nisha,AI,89,F,Chennai
+15,Om,CSE,81,M,Tirunelveli
